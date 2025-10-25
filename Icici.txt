@@ -1,0 +1,29 @@
+Hi
+Devops Tools
+
+1 .Git
+2. Maven
+3. Ansible
+4. Docker
+5. Kubernates
+
+Aws Services
+
+1. Ec2
+2. Iam
+3.ami
+4.s3
+5. vpc
+6. Load balcer
+
+Automation Tools
+
+Shell scripting
+Teraraform
+yaml scriptibg
+
+
+
+Linux
+
+
